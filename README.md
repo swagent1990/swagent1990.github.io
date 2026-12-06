@@ -1,6 +1,3 @@
-/etc/profile.d/Z99-cloud-locale-test.sh: line 14: /dev/null: Permission denied
-/etc/profile.d/Z99-cloudinit-warnings.sh: line 7: /dev/null: Permission denied
-/root/.profile: line 9: /dev/null: Permission denied
 # 김승연 개발자 포트폴리오
 
 잡코리아·사람인 등 채용 플랫폼 제출을 위한 개인 개발자 포트폴리오입니다.
