@@ -75,7 +75,7 @@
 
 | 차량용 승객안내단말기 | 정류장 안내단말기(BIT) | 버스정보시스템(BIS) 연계 |
 |---|---|---|
-| [![차량용 승객안내단말기](https://img.youtube.com/vi/LVnrprXDh2w/hqdefault.jpg)](https://youtu.be/LVnrprXDh2w) | [![정류장 BIT](https://img.youtube.com/vi/nXhUuBQJ_f0/hqdefault.jpg)](https://youtu.be/nXhUuBQJ_f0) | [![BIS 연계](https://img.youtube.com/vi/0UD1BDS6aTU/hqdefault.jpg)](https://youtu.be/0UD1BDS6aTU) |
+| [![차량용 안내기·전광판 연동제어](https://img.youtube.com/vi/WixAXrN0rd4/hqdefault.jpg)](https://youtu.be/WixAXrN0rd4) | [![정류장 BIT](https://img.youtube.com/vi/nXhUuBQJ_f0/hqdefault.jpg)](https://youtu.be/nXhUuBQJ_f0) | [![BIS 연계](https://img.youtube.com/vi/0UD1BDS6aTU/hqdefault.jpg)](https://youtu.be/0UD1BDS6aTU) |
 
 - Kotlin/Android, C#, RS-232, FTP, 모뎀·유선 통신
 - GNSS 위치와 운행 데이터 실시간 연동
