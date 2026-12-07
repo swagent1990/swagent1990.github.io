@@ -77,7 +77,17 @@
 - GNSS 위치와 운행 데이터 실시간 연동
 - PCB 제어, 사운드 출력, 한국어·영어·중국어·일본어 TTS
 
-[안동시 장비 연동 MP4 영상](./assets/videos/andong.mp4)
+#### 정류장 버스안내시스템
+
+[![정류장 버스안내시스템](assets/images/andong-bit-kiosk.jpg)](./assets/videos/andong-bit-kiosk.mp4)
+
+#### 실시간 도착정보 LED 전광판
+
+[![실시간 도착정보 LED 전광판](assets/images/andong-led-display.jpg)](./assets/videos/andong-led-display.mp4)
+
+#### LCD 안내화면·LED 공지 연동
+
+[![LCD 안내화면과 LED 공지 연동](assets/images/andong-integrated-display.jpg)](./assets/videos/andong-integrated-display.mp4)
 
 ---
 
