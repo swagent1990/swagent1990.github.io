@@ -24,7 +24,7 @@
 
 2017년부터 스마트홈, 공공기관, 교통, 커머스와 기업 업무 시스템을 구축해 왔습니다. Android 애플리케이션 개발을 중심으로 Java/Spring 및 Django 백엔드, 관리자 시스템, 실시간 통신과 IoT 장비 연동까지 수행해 왔습니다.
 
-[**포트폴리오 웹사이트 보기**](https://swagent1990.github.io/) · [**경력서 PDF**](./Kim-Seungyeon-Resume.pdf) · **sw.agent.1990@gmail.com**
+[**포트폴리오 MD 문서**](./PORTFOLIO.md) · [**포트폴리오 웹사이트**](https://swagent1990.github.io/) · [**경력서 PDF**](./Kim-Seungyeon-Resume.pdf) · **sw.agent.1990@gmail.com**
 
 ## 핵심 역량
 
