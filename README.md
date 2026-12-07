@@ -15,6 +15,7 @@
 | **주요 기술** | Kotlin · Java/Spring · Django · PHP/Laravel · C# · AWS · MQTT · SIP · RS-485/232 |
 | **학력** | 경복고등학교 졸업 · 안드로이드 앱 개발 NCS 과정 이수 |
 | **근무 지역** | 서울 |
+| **연락처** | [010-8072-7500](tel:+821080727500) |
 | **지원 형태** | 정규직 · 계약직 · 프리랜서 |
 | **이메일** | [sw.agent.1990@gmail.com](mailto:sw.agent.1990@gmail.com) |
 
