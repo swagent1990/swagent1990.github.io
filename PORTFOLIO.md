@@ -117,19 +117,9 @@
 
 **Kotlin · Android · C# · GNSS · 티머니 연동 · 모뎀 통신 · RS-232 · FTP · TCP/IP · PCB 제어 · TTS**
 
-### 실제 영상 1 — 차량용 안내기·전광판 연동제어
+### 실제 장비 연동 영상
 
-[![안동시 차량용 안내기·전광판 연동제어 영상](https://img.youtube.com/vi/WixAXrN0rd4/hqdefault.jpg)](https://youtu.be/WixAXrN0rd4)
-
-### 실제 영상 2 — 정류장 버스정보안내단말기(BIT)
-
-[![정류장 BIT 영상](https://img.youtube.com/vi/nXhUuBQJ_f0/hqdefault.jpg)](https://youtu.be/nXhUuBQJ_f0)
-
-### 실제 영상 3 — 버스정보시스템(BIS) 연계
-
-[![버스정보시스템 BIS 연계 영상](https://img.youtube.com/vi/0UD1BDS6aTU/hqdefault.jpg)](https://youtu.be/0UD1BDS6aTU)
-
-▶ [장비 연동 원본 영상 보기](./assets/videos/andong.mp4)
+▶ [안동시 버스 교통정보 시스템 MP4 직접 재생](./assets/videos/andong.mp4)
 
 ---
 
