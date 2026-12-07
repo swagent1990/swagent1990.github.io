@@ -117,9 +117,9 @@
 
 **Kotlin · Android · C# · GNSS · 티머니 연동 · 모뎀 통신 · RS-232 · FTP · TCP/IP · PCB 제어 · TTS**
 
-### 실제 영상 1 — 차량용 승객안내단말기
+### 실제 영상 1 — 차량용 안내기·전광판 연동제어
 
-[![차량용 승객안내단말기 영상](https://img.youtube.com/vi/LVnrprXDh2w/hqdefault.jpg)](https://youtu.be/LVnrprXDh2w)
+[![안동시 차량용 안내기·전광판 연동제어 영상](https://img.youtube.com/vi/WixAXrN0rd4/hqdefault.jpg)](https://youtu.be/WixAXrN0rd4)
 
 ### 실제 영상 2 — 정류장 버스정보안내단말기(BIT)
 
