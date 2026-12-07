@@ -46,6 +46,18 @@
 
 [전체 구동 영상 보기](./assets/videos/wallpad.mp4)
 
+#### 기능별 영상
+
+| 조명 제어 | 난방 제어 | 환기 제어 | 가스 차단 |
+|---|---|---|---|
+| [![조명 제어](assets/images/wallpad-features/lighting-control.jpg)](./assets/videos/wallpad-features/lighting-control.mp4) | [![난방 제어](assets/images/wallpad-features/heating-control.jpg)](./assets/videos/wallpad-features/heating-control.mp4) | [![환기 제어](assets/images/wallpad-features/ventilation-control.jpg)](./assets/videos/wallpad-features/ventilation-control.mp4) | [![가스 차단](assets/images/wallpad-features/gas-valve.jpg)](./assets/videos/wallpad-features/gas-valve.mp4) |
+
+| 에너지 조회 | 택배·우편 | 경비실 통화 | 엘리베이터 호출 |
+|---|---|---|---|
+| [![에너지 조회](assets/images/wallpad-features/energy-usage.jpg)](./assets/videos/wallpad-features/energy-usage.mp4) | [![택배·우편](assets/images/wallpad-features/parcel-mail.jpg)](./assets/videos/wallpad-features/parcel-mail.mp4) | [![경비실 통화](assets/images/wallpad-features/guard-call.jpg)](./assets/videos/wallpad-features/guard-call.mp4) | [![엘리베이터 호출](assets/images/wallpad-features/elevator-call.jpg)](./assets/videos/wallpad-features/elevator-call.mp4) |
+
+각 영상은 Android 월패드 사용자 화면, 장치 제어 명령, 서버 상태 동기화 및 단지 서비스 연동 결과를 보여줍니다.
+
 ---
 
 ### 경기도농수산진흥원 농산물 재배 현황 조사

@@ -53,6 +53,19 @@
 
 ▶ [월패드 전체 구동 영상 보기](./assets/videos/wallpad.mp4)
 
+### 주요 기능별 구현 영상
+
+| 기능 | 구현 내용 | 영상 |
+|---|---|---|
+| 조명 통합 제어 | 공간별 조명 조회, 개별·전체 제어 및 상태 동기화 | [재생](./assets/videos/wallpad-features/lighting-control.mp4) |
+| 난방 제어 | 방별 난방 조회, 희망 온도 설정과 전체 제어 | [재생](./assets/videos/wallpad-features/heating-control.mp4) |
+| 환기 제어 | 운전·정지, 모드·풍량 변경과 장치 상태 반영 | [재생](./assets/videos/wallpad-features/ventilation-control.mp4) |
+| 가스 밸브 | 현재 상태 조회와 안전 차단 명령 처리 | [재생](./assets/videos/wallpad-features/gas-valve.mp4) |
+| 에너지 사용량 | 전기·수도·가스 사용량 및 기간별 추이 시각화 | [재생](./assets/videos/wallpad-features/energy-usage.mp4) |
+| 택배·우편 | 보관함 수신 이력과 수령 상태 서버 연동 | [재생](./assets/videos/wallpad-features/parcel-mail.mp4) |
+| 경비실 통화 | SIP 기반 호출, 통화 상태와 종료 흐름 처리 | [재생](./assets/videos/wallpad-features/guard-call.mp4) |
+| 엘리베이터 호출 | 호출 요청 전송, 처리 결과와 도착 상태 안내 | [재생](./assets/videos/wallpad-features/elevator-call.mp4) |
+
 ---
 
 ## 2. 스마트홈 통합 관리자
