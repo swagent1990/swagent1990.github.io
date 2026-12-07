@@ -1,18 +1,89 @@
-# 김승연 개발자 포트폴리오
+# 김승연 | Android · Backend · IoT Developer
 
-잡코리아·사람인 등 채용 플랫폼 제출을 위한 개인 개발자 포트폴리오입니다.
+현장 앱부터 서버, 관리자 시스템, 통신 장비까지 연결해 실제 운영 환경에서 동작하는 서비스를 개발합니다. 2017년부터 스마트홈, 공공기관, 교통, 커머스와 기업 업무 시스템을 구축해 왔습니다.
 
-## 주요 분야
+[**포트폴리오 웹사이트 보기**](https://swagent1990.github.io/) · [**경력서 PDF**](./Kim-Seungyeon-Resume.pdf) · **sw.agent.1990@gmail.com**
 
-- Android · Kotlin 기반 현장 앱과 스마트홈 월패드
-- Spring Boot · Django 기반 백엔드와 관리자 시스템
-- IoT 장비, MQTT, SIP, WebSocket 연동
-- 공공기관, 교통, 커머스와 기업 업무 시스템
+## 핵심 역량
 
-## 실행
+| Android · 현장 앱 | Backend · API | IoT · 통신 | 운영 시스템 |
+|---|---|---|---|
+| Kotlin, Coroutines, Flow, Hilt, Room | Java/Spring, Django, PHP/Laravel | MQTT, SIP, RS-485/232, GPIO, BLE | 관리자, 통계, 관제, AWS, Docker |
 
-별도 빌드 없이 `index.html`을 열면 확인할 수 있는 정적 사이트입니다. GitHub Pages에 바로 게시할 수 있습니다.
+## 대표 프로젝트
 
-## 공개 범위
+### 스마트홈 월패드 통합 제어 시스템
 
-공개 가능한 프로젝트 자료만 포함했으며 계정, 연락처, 내부 서버 주소와 고객 개인정보는 제외했습니다.
+<img src="assets/previews/wallpad.gif" width="560" alt="스마트홈 월패드 실제 구동 화면">
+
+- Kotlin/Android 기반 월패드 애플리케이션 개발
+- 조명·난방·환기·에어컨·가스·커튼·도어락 등 세대 기기 제어
+- SIP 영상통화, MQTT 이벤트, REST API, TLS/mTLS 및 장애 복구
+- 온디바이스 음성 인식 → 명령 해석 → 기기 제어 → 음성 응답 흐름 연동
+
+[전체 구동 영상 보기](./assets/videos/wallpad.mp4)
+
+---
+
+### 경기도농수산진흥원 농산물 재배 현황 조사
+
+<p>
+  <img src="assets/previews/agri.gif" width="360" alt="농산물 재배 현황 조사 앱 구동 화면">
+  <img src="assets/images/agri-tablet.webp" width="360" alt="현장 태블릿 조사 화면">
+</p>
+
+<p>
+  <img src="assets/images/agri-splash.png" width="220" alt="농산물 조사 앱 시작 화면">
+  <img src="assets/images/agri-admin.webp" width="500" alt="농산물 조사 관리자 화면">
+</p>
+
+- 현장 태블릿 조사 앱과 PC 관리자 시스템 개발
+- 지도 기반 필지 확인, 큰 글씨와 단순 동선, 현장 사진·위치 기록
+- 통신 불안정 환경을 고려한 오프라인 저장 및 서버 동기화
+
+[실제 앱 영상 보기](./assets/videos/agri-survey.mp4)
+
+---
+
+### 안동시·예천 버스 교통정보 시스템
+
+<img src="assets/previews/andong.gif" width="640" alt="안동시 버스 교통정보 장비 연동 영상">
+
+버스 190대의 티머니·GNSS·모뎀 통신과 차량용 안내단말기, 정류장 BIT, 다국어 TTS를 연동했습니다.
+
+| 차량용 승객안내단말기 | 정류장 안내단말기(BIT) | 버스정보시스템(BIS) 연계 |
+|---|---|---|
+| [![차량용 승객안내단말기](https://img.youtube.com/vi/LVnrprXDh2w/hqdefault.jpg)](https://youtu.be/LVnrprXDh2w) | [![정류장 BIT](https://img.youtube.com/vi/nXhUuBQJ_f0/hqdefault.jpg)](https://youtu.be/nXhUuBQJ_f0) | [![BIS 연계](https://img.youtube.com/vi/0UD1BDS6aTU/hqdefault.jpg)](https://youtu.be/0UD1BDS6aTU) |
+
+- Kotlin/Android, C#, RS-232, FTP, 모뎀·유선 통신
+- GNSS 위치와 운행 데이터 실시간 연동
+- PCB 제어, 사운드 출력, 한국어·영어·중국어·일본어 TTS
+
+---
+
+### 쇼피파이 운영 자동화
+
+<p>
+  <img src="assets/images/jhshopi-dashboard.png" width="520" alt="쇼피파이 통합 운영 대시보드">
+  <img src="assets/images/jhshopi-architecture.png" width="520" alt="쇼피파이 운영 자동화 시스템 구성도">
+</p>
+
+- Django, Celery, PostgreSQL, Redis, AWS 기반 운영 자동화
+- 다중 스토어 상품·재고·가격·주문 통합 및 대량 작업 처리
+- 실시간 작업 상태와 운영 지표 관제
+
+[시스템 구동 영상 보기](./assets/videos/jhshopi.mp4)
+
+## 그 밖의 구축 경험
+
+- 잡플래닛 AI 연동 채용 추천 및 경기도일자리재단 잡아바 운영
+- 공공기관 행정·교육·문화·교통 시스템 Java/Spring 개발
+- 제조 PCB 장비 오류 실시간 ERP 연동
+- 용인시 박물관 키오스크와 TCP/RS-232 장비 연동
+- 피아노 연습실 예약·관리 플랫폼과 Android/iOS 앱 개발
+
+## 기술 스택
+
+`Kotlin` `Java` `Spring` `Django` `PHP` `Laravel` `C#` `JavaScript` `React` `Vue` `PostgreSQL` `MySQL` `Oracle` `Redis` `AWS` `Docker` `MQTT` `SIP` `WebSocket` `RS-485` `RS-232` `GPIO` `BLE`
+
+> 공개 가능한 화면과 자료만 수록했습니다. 계정, 서버 주소, 인증 정보, 고객 개인정보 및 내부 설계 자료는 제외했습니다.
